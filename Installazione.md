@@ -35,7 +35,8 @@ Compilato il form, fare click su continua.
 *Cause frequenti:* 
 * La posizione specificata non esiste: ad esempio, se si è scritto l'indirizzo in maniera errata
 * E' negato l'accesso alla posizione specificata: ad esempio, se è un server accessibile solo a pochi utenti
-* La posizione specificata è offline/non funzionante: contattare l'assistenza del fornitore del database
+* La posizione specificata è offline/non funzionante: contattare l'assistenza del fornitore del database.  
+
 ##### Accesso negato per l'utente con la password specificata
 *Cause frequenti:* 
 * Nome utente e password errati: controllare che il nome utente e la password siano corretti
